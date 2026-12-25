@@ -60,7 +60,7 @@ Built on **wlroots** with a custom BSP layout engine.
 - Floating, Monocle & Tiling layouts
 - Custom Wayland protocol (`zwp_uwm_bar_v1`)
 - Per-window opacity & unfocus dimming
-- Daily-driver compositor on Artix Linux
+- Daily-driver compositor on Arch Linux
 
 </details>
 
@@ -298,7 +298,7 @@ Designed for speed and minimal resource usage.
 ---
 
 
-*Artix Linux · Neovim · a terminal for everything that can be a terminal*
+*Arch Linux · Neovim · a terminal for everything that can be a terminal*
 
 [!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/abhishekkrishna)
 
